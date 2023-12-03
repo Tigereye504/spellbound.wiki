@@ -1,9 +1,65 @@
-Welcome to the spellbound wiki!
+# Spellbound Enchantments Wiki
 
-This landing page is a placeholder while I figure out how this wiki works.
+Spellbound Enchantments currently adds 45 enchantments to Minecraft. This wiki serves to help users know what they all do.
+
+## Damage Enchantments
+
+Dullness - OSHA compliant tools
+
+Jousting - Velocity-based damage
+
+Priming - Rig the enemy to explode
+
+Rampage - Massive damage during kill streak
+
+Trophy Collecting - Grow stronger with each skull taken
+
+~~Mounted - Increase damage while mounted~~
+
+## Efficiency Enchantments
+
+Acceleration - Speed up during continuous use
+
+Demolition - Blast mining
+
+Rock Collecting - Grow faster with each stone mined
+
+Widened - Harvest in an AoE
 
 ## Protection Enchantments
 
-[Hearty](https://github.com/Tigereye504/spellbound/wiki/Hearty) - Raw Hitpoints
+Death Wish - The best defense is a good offense
 
-[Red Alert](https://github.com/Tigereye504/spellbound/wiki/Red-Alert) - Layers of Perfect Defense
+Flesh Wound - Gain temporary health whenever injured
+
+Grace - Extended invulnerability frames
+
+[Hearty](../Hearty) - Raw hitpoints
+
+Last Gasp - Fight for your life
+
+[Red Alert](../Red-Alert) - Layers of absolute defense
+
+## Unbreaking Enchantments
+
+Buffered - Free uses every few seconds
+
+Saturated - Use saturation before durability
+
+## Repair Enchantments
+
+Legacy - Pass enchantments on to successors
+
+Metabolising - Consume hunger for repairs
+
+Photosynthetic - Consume sunlight for repairs
+
+Resurfacing - Appear in chests after breaking
+
+Selfish - Steal durability from other equipment
+
+Skotosynthetic - Consume darkness for repairs
+
+## Utility Enchantments
+
+## Other Enchantments
