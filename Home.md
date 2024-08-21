@@ -38,7 +38,7 @@ Grace - Extended invulnerability frames
 
 Last Gasp - Fight for your life
 
-[Red Alert](../Red-Alert) - Layers of absolute defense
+[Red Alert](./Red-Alert) - Layers of absolute defense
 
 ## Unbreaking Enchantments
 
