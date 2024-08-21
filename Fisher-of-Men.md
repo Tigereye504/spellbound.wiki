@@ -1,4 +1,4 @@
-**Type:** Lure
+**Type:** Lure 
 **Rarity:** Uncommon  
 **Levels:** 3  
 **Primary Targets:** Fishing Rods  
