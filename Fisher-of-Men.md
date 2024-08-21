@@ -1,9 +1,9 @@
-Type: Lure
-Rarity: Uncommon
-Levels: 3
-Primary Targets: Fishing Rods
-Secondary Targets: -
-Treasure: No
+**Type:** Lure
+**Rarity:** Uncommon
+**Levels:** 3
+**Primary Targets:** Fishing Rods
+**Secondary Targets:** -
+**Treasure:** No
 
 ## Description:
 
