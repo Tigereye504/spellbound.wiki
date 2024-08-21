@@ -34,7 +34,7 @@ Flesh Wound - Gain temporary health whenever injured
 
 Grace - Extended invulnerability frames
 
-[Hearty](../Hearty) - Raw hitpoints
+[Hearty](./Hearty) - Raw hitpoints
 
 Last Gasp - Fight for your life
 
