@@ -64,4 +64,4 @@ Skotosynthetic - Consume darkness for repairs
 
 ## Other Enchantments
 
-Fisher of Men - Kill enemies for fish
+[Fisher of Men](./Fisher-of-Men) - Kill enemies for fish
