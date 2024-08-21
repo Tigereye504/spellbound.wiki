@@ -1,8 +1,8 @@
-**Type:** Protection  
+**Type:** Lure
 **Rarity:** Uncommon  
-**Levels:** 4  
-**Primary Targets:** Any Armor  
-**Secondary Targets:** Shields (if enabled)  
+**Levels:** 3  
+**Primary Targets:** Fishing Rods  
+**Secondary Targets:** -  
 **Treasure:** No  
 
 ## Description:
