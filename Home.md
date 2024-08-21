@@ -4,7 +4,7 @@ Spellbound Enchantments currently adds 45 enchantments to Minecraft. This wiki s
 
 ## Damage Enchantments
 
-Dullness - OSHA compliant tools
+[Dullness](./Dullness) - OSHA compliant tools
 
 Jousting - Velocity-based damage
 
