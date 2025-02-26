@@ -28,7 +28,7 @@ Widened - Harvest in an AoE
 
 ## Protection Enchantments
 
-Death Wish - The best defense is a good offense
+[Death Wish](./Death Wish) - The best defense is a good offense
 
 Flesh Wound - Gain temporary health whenever injured
 
