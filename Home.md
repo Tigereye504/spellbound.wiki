@@ -1,6 +1,6 @@
 # Spellbound Enchantments Wiki
 
-Spellbound Enchantments currently adds 45 enchantments to Minecraft. This wiki serves to help users know what they all do.
+Spellbound Enchantments currently adds 48 enchantments to Minecraft. This wiki serves to help users know what they all do.
 
 ## Damage Enchantments
 
