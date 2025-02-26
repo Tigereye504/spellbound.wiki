@@ -30,7 +30,7 @@ Widened - Harvest in an AoE
 
 [Death Wish](./Death-Wish) - The best defense is a good offense
 
-Flesh Wound - Gain temporary health whenever injured
+[Flesh Wound](./Flesh-Wound) - Gain temporary health when injured
 
 Grace - Extended invulnerability frames
 
